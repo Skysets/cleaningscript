@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" width="400" height="120">
+  <defs>
+    <linearGradient id="sparkle-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0077B6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00B4D8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background rounded rectangle -->
+  <rect x="0" y="0" width="400" height="120" rx="12" ry="12" fill="white"/>
+
+  <!-- House/sparkle icon -->
+  <g transform="translate(20, 15)">
+    <!-- House shape -->
+    <path d="M45 35 L25 55 L25 85 L65 85 L65 55 Z" fill="url(#sparkle-grad)" stroke="none"/>
+    <!-- Door -->
+    <rect x="38" y="62" width="14" height="23" rx="2" fill="white"/>
+    <!-- Sparkle stars -->
+    <g fill="#F77F00">
+      <!-- Star 1 - top right -->
+      <path d="M72 20 L74 26 L80 28 L74 30 L72 36 L70 30 L64 28 L70 26 Z"/>
+      <!-- Star 2 - smaller -->
+      <path d="M58 10 L59.5 14 L63.5 15.5 L59.5 17 L58 21 L56.5 17 L52.5 15.5 L56.5 14 Z"/>
+      <!-- Star 3 - tiny -->
+      <path d="M80 12 L81 14.5 L83.5 15.5 L81 16.5 L80 19 L79 16.5 L76.5 15.5 L79 14.5 Z"/>
+    </g>
+    <!-- Broom handle across -->
+    <line x1="10" y1="90" x2="80" y2="25" stroke="#1D3557" stroke-width="3" stroke-linecap="round"/>
+    <!-- Broom bristles -->
+    <g stroke="#F77F00" stroke-width="2" stroke-linecap="round" fill="none">
+      <line x1="4" y1="88" x2="12" y2="96"/>
+      <line x1="8" y1="86" x2="14" y2="94"/>
+      <line x1="12" y1="88" x2="18" y2="96"/>
+      <line x1="6" y1="92" x2="16" y2="98"/>
+    </g>
+  </g>
+
+  <!-- Text: MAIDS R US -->
+  <text x="115" y="58" font-family="Poppins, Arial, Helvetica, sans-serif" font-weight="800" font-size="38" fill="#1D3557" letter-spacing="1">
+    MAIDS
+    <tspan fill="#0077B6"> R </tspan>
+    <tspan fill="#1D3557">US</tspan>
+  </text>
+
+  <!-- Tagline -->
+  <text x="115" y="80" font-family="Poppins, Arial, Helvetica, sans-serif" font-weight="400" font-size="13" fill="#0077B6" letter-spacing="3">
+    TAMPA'S TRUSTED CLEAN
+  </text>
+
+  <!-- Accent underline -->
+  <rect x="115" y="86" width="180" height="3" rx="1.5" fill="url(#sparkle-grad)"/>
+</svg>
